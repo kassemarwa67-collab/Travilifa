@@ -1,0 +1,131 @@
+
+
+*{ 
+
+    font-family: 'Poppins', sans-serif; }
+
+
+.navbar
+{ padding: 10px; }
+.navbar-brand
+{ 
+     color: #fff ;
+     }
+.navbar-nav .nav-link{
+     color: #fff; font-weight: 500;
+      padding: 10px;
+     }
+
+.hero-section{
+  position: relative;
+  min-height: 640px;
+  background-image: url(https://i.pinimg.com/736x/25/bd/9a/25bd9a5d16f4ae3934515d032489f7d3.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-overlay{
+  min-height: 640px;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(10,40,30,.35) 0%, rgba(10,40,30,.25) 60%, rgba(10,40,30,.55) 100%);
+}
+.hero-title{ 
+  
+    margin-bottom: 1px; 
+    text-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.hero-sub{ 
+    max-width: 720px;
+      margin-bottom: 2px; }
+.search-bar{
+     max-width: 900px;
+      border-radius: 50px;
+       box-shadow: 0 10px 30px rgba(0,0,0,.2);
+        overflow: hidden; }
+
+
+.eyebrow{ 
+    color:#1c7a5e; 
+     letter-spacing: .5px;
+       }
+.section-title{ 
+    
+     margin: 10px 0 10px; }
+
+.collage-wrap{
+  width: 100%;
+  height: 480px;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #eef3f1;
+      font-size: large;
+
+}
+.collage-single{
+  width: 100%;
+  height: 100%;
+  display: block;
+      font-size: large;
+
+}
+
+.stat-number{
+     color: #1c7a5e;
+      margin-bottom: 10px; }
+.stat-label{ 
+    color: #6b7a76; 
+    font-size: large;
+    margin-bottom: 0; }
+
+.bg-light-green{
+     background: #d7ffef; }
+
+.dest-card{
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+  height: 100%;
+}
+.dest-card:hover{ transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0,0,0,.12); }
+.dest-card img{
+  width: 100%;
+  height: 220px;
+  background-color: #eef3f1;
+  display: block;
+}
+.dest-card .dest-body{ 
+    padding: 1px 1px 1px; }
+.dest-card h5{ font-weight: 700;
+     margin-bottom: 10px; }
+.dest-meta{ 
+    display: flex; 
+    justify-content: space-between; 
+    color: #6b7a76;
+ }
+.dest-meta .price{ 
+    color:#09120f; 
+    font-weight: 700; }
+
+.testi-card{
+     background: #fff; 
+     border: 1px solid #ececec;
+      border-radius: 12px;
+       padding: 10px;
+        height: 100%; }
+.testi-avatar{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #eef3f1;
+  display: block;
+  margin-bottom: 10px;
+}
+
+
+.social-icon:hover{ background: #fff; color: var(--brand-green); }
+
+@media (max-width: 991.98px){
+  .navbar{ background: var(--brand-green-dark); }
+  .collage-wrap{ height: 340px; margin-bottom: 2rem; }
+  .hero-title{ font-size: 1.9rem; }
+}
